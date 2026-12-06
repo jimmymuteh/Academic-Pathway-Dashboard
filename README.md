@@ -10,4 +10,4 @@
 - **Impact:** Enables teachers and school stakeholders to explore outcomes visually and guide earlier, more targeted academic pathway decisions.
 
 ## Dashboard Preview
-![Rwang'ondu Academic Pathway Dashboard](assets/School-Dashboard.jpg)
+![Rwang'ondu Academic Pathway Dashboard](assets/School-Dashboard.png)
